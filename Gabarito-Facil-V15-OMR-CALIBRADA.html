@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gabarito Fácil V15 — OMR calibrada - Correção OMR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7f8;font-family:Arial,sans-serif;color:#16343a}header{padding:24px;color:white;background:linear-gradient(120deg,#087f8c,#155e75)}header h1{margin:0}header p{margin:8px 0 0}.wrap{max-width:1050px;margin:18px auto;padding:0 12px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.tabs button{border:0;border-radius:10px;padding:12px;background:white;font-weight:bold;cursor:pointer}.tabs button.on{background:#087f8c;color:white}.panel{display:none}.panel.on{display:block}.card{background:white;padding:18px;border-radius:14px;border:1px solid #dce6e8;margin-bottom:15px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}label{display:block;font-weight:bold;margin:10px 0 5px;font-size:14px}input,select,textarea{width:100%;padding:11px;border:1px solid #cbd7db;border-radius:8px;font-size:16px}button.action{background:#087f8c;color:white;border:0;border-radius:9px;padding:12px 16px;cursor:pointer;font-weight:bold;margin-top:10px}button.secondary{background:#e7f3f4;color:#13535c}.notice{background:#e9f5f6;padding:12px;border-radius:10px}.list{padding:8px 0}.row{padding:7px 0;border-bottom:1px solid #eee}.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}.answer-list{display:flex;flex-direction:column;gap:3px;margin:8px 0}.answer-row{display:flex;align-items:center;gap:10px;padding:3px 6px;border:1px solid #e0e6e8;border-radius:6px;break-inside:avoid}.answer-row b{min-width:24px}.answer-row .bubble{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;border:1px solid #333;border-radius:50%;font-size:12px}.print-pages{display:block}.print-page{height:281mm;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:3mm;page-break-after:always;break-after:page;align-content:stretch}.print-page:last-child{page-break-after:auto;break-after:auto}.print-card{position:relative!important;min-width:0;min-height:0;height:100%;overflow:hidden;padding:8mm 7mm!important;margin:0!important;border:1px solid #999!important;border-radius:3px!important;display:flex;flex-direction:column;justify-content:flex-start}.fiducial{position:absolute!important;display:block!important;width:5mm!important;height:5mm!important;min-width:5mm!important;min-height:5mm!important;background:#000!important;border:0!important;z-index:99!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.fiducial.tl{top:2mm!important;left:2mm!important}.fiducial.tr{top:2mm!important;right:2mm!important}.fiducial.bl{bottom:2mm!important;left:2mm!important}.fiducial.br{bottom:2mm!important;right:2mm!important}.print-card h2{font-size:13px;margin:0 0 3mm;text-align:center}.print-card p{font-size:8px;margin:1.2mm 0}.print-card .answer-list{display:flex;flex:1;flex-direction:column;justify-content:space-evenly;gap:0;margin:2mm 0;min-height:0}.print-card .answer-row{flex:1;display:flex;align-items:center;padding:0 2mm;gap:2mm;border-radius:2px;min-height:0}.print-card .answer-row b{min-width:7mm;font-size:8px}.print-card .answer-row>div{display:flex;align-items:center;justify-content:space-around;flex:1;gap:0!important}.print-card .answer-row .bubble{width:5.2mm;height:5.2mm;font-size:8px;flex:none}.print-card .qr-area{margin-top:1mm!important;min-height:8mm;align-items:center}.print-card .fiducial{width:3.5mm;height:3.5mm}.print-card .qr-area img,.print-card .qr-area canvas{width:8mm!important;height:8mm!important}.q{padding:10px;border:1px solid #e0e6e8;border-radius:9px}.q b{display:block;margin-bottom:6px}.choices{display:flex;gap:8px;flex-wrap:wrap}.choices label{font-weight:normal;margin:0}.choices input{width:auto}.hidden{display:none}.omr-good{color:#176b35;font-weight:bold}.omr-warn{color:#8a5200;font-weight:bold}.omr-bad{color:#a21c1c;font-weight:bold}#omrAnswers table td{padding:5px}#omrResult{margin-top:12px;min-height:48px}#omrCanvas{display:none}#omrAnswers select{max-width:90px}#qr{display:flex;justify-content:center;padding:14px}table{width:100%;border-collapse:collapse}td,th{padding:8px;border:1px solid #ddd;text-align:center}td:first-child{text-align:left}@page{size:A4 portrait;margin:8mm}@media print{body{background:white;margin:0}.tabs,header,.no-print{display:none!important}.panel{display:none!important}#printSheet{display:block!important;padding:0!important;margin:0!important}.wrap{max-width:none;margin:0;padding:0}#printSheet .print-page{display:grid!important;break-after:page;page-break-after:always}#printSheet .print-page:last-child{break-after:auto;page-break-after:auto}#printSheet .print-card{display:block!important;position:relative!important;break-inside:avoid;page-break-inside:avoid}#printSheet .print-card .fiducial{display:block!important;position:absolute!important;background:#000!important;width:5mm!important;height:5mm!important;z-index:999!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style><script async src="https://docs.opencv.org/4.x/opencv.js" onload="window.cvScriptLoaded=true"></script></head><body>
+<header><h1>Gabarito Fácil</h1><p>Turmas • Avaliações • Gabaritos • Código da prova • Correção</p></header><div class="wrap">
+<div class="tabs"><button class="on" data-panel="turmas">Turmas e alunos</button><button data-panel="avaliacao">Criar avaliação</button><button data-panel="gabarito">Preencher gabarito</button><button data-panel="cartao">Cartão-resposta</button><button data-panel="correcao">Identificar / corrigir</button></div>
+<section id="turmas" class="panel on"><div class="card"><h2>Cadastro de turmas e alunos</h2><div class="grid"><div><label>Escola</label><input id="school" placeholder="Escola"></div><div><label>Professor(a)</label><input id="teacher" placeholder="Nome do(a) professor(a)"></div><div><label>Turma</label><input id="className" placeholder="Ex.: 8º Ano A"></div></div><label>Alunos (um nome por linha)</label><textarea id="students" rows="6"></textarea><button class="action" id="saveClass">Salvar turma</button><button class="action secondary" id="csvBtn">Importar CSV</button><input type="file" accept=".csv,.txt" id="csv" class="hidden"><div id="classList"></div></div></section>
+<section id="avaliacao" class="panel"><div class="card"><h2>Nova avaliação</h2><div class="grid"><div><label>Título da avaliação</label><input id="examTitle" placeholder="Ex.: Avaliação de Matemática"></div><div><label>Turma</label><select id="classSelect"></select></div><div><label>Número de questões</label><select id="questionCount"><option>5</option><option>10</option><option>15</option><option>20</option><option>25</option><option>30</option><option>40</option><option>50</option></select></div><div><label>Alternativas</label><select id="altCount"><option value="5">A–E (5 alternativas)</option><option value="4">A–D (4 alternativas)</option></select></div><div><label>Valor total da prova</label><input type="number" id="examTotal" value="10" step=".1"></div></div><button class="action" id="createExam">Criar avaliação</button><div id="examList"></div></div></section>
+<section id="gabarito" class="panel"><div class="card"><h2>Preencher gabarito oficial</h2><label>Selecione a avaliação</label><select id="answerExamSelect"></select><div id="answerEditor"></div><button class="action" id="saveAnswers">Salvar gabarito</button><div id="answerStatus"></div></div></section>
+<section id="cartao" class="panel"><div class="card"><h2>Gerar cartão-resposta para impressão</h2><label>Avaliação</label><select id="cardExamSelect"></select><label>Quantidade de cartões para imprimir</label><input id="cardCopies" type="number" min="1" max="300" value="3"><p class="notice">A quantidade sugerida é ajustada conforme o número de questões; cartões adicionais serão distribuídos em outras folhas.</p><button class="action" id="generateCard">Gerar cartão-resposta</button><div id="cardPreview"></div><button class="action secondary hidden" id="printCard">Imprimir / salvar PDF</button></div></section>
+<section id="correcao" class="panel"><div class="card"><h2>Identificação e leitura do cartão</h2><p class="notice">Escolha uma avaliação com gabarito salvo. O código já fica registrado e vinculado à prova. Selecione o aluno e abra a câmera para posicionar o cartão.</p><label>Prova / código</label><select id="examPicker"><option value="">Selecione a prova</option></select><div id="loadedExam" class="notice hidden"></div><label>Selecione o aluno</label><select id="studentSelect"><option value="">Selecione o aluno</option></select><div class="camera-actions"><button class="action" id="startCamera">Abrir câmera ao vivo</button><button class="action secondary" id="stopCamera">Fechar câmera</button></div><video id="cameraVideo" autoplay playsinline muted style="display:none;width:100%;max-height:55vh;object-fit:contain;background:#111;border-radius:10px"></video><div id="omrResult" class="notice" aria-live="polite">Selecione a prova e o aluno; depois abra a câmera para iniciar a leitura óptica.</div><div id="omrAnswers" class="card hidden"></div><canvas id="omrCanvas" class="hidden"></canvas></div></section>
+<section id="printSheet" class="panel"><div id="printContent"></div></section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);let classes=JSON.parse(localStorage.getItem('gf4_classes')||'[]'),exams=JSON.parse(localStorage.getItem('gf4_exams')||'[]'),active=null;
+function nextExamCode(){let nums=exams.map(e=>/^P(\d+)$/.test(e.code||'')?Number(e.code.slice(1)):0);return 'P'+String(Math.max(0,...nums)+1).padStart(3,'0')}
+// Migração: avaliações antigas que já têm gabarito recebem um código sequencial.
+exams.forEach(e=>{if(e.answers&& !/^P\d+$/.test(e.code||''))e.code=null});
+exams.filter(e=>e.answers&&!e.code).forEach(e=>e.code=nextExamCode());
+function persist(){localStorage.setItem('gf4_classes',JSON.stringify(classes));localStorage.setItem('gf4_exams',JSON.stringify(exams));renderClasses();fillSelects();renderExams();renderExamPicker()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));document.querySelectorAll('.panel').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.panel).classList.add('on')});
+function renderClasses(){let out=$('classList');out.innerHTML=classes.map((c,i)=>'<div class="card"><b>'+esc(c.school)+' — '+esc(c.name)+'</b><p>Professor(a): '+esc(c.teacher||'Não informado')+'</p><p>'+c.students.length+' aluno(s)</p>'+c.students.map((s,n)=>'<div class="row">'+(n+1)+'. '+esc(s)+'</div>').join('')+'<button class="action secondary delete-class" data-index="'+i+'">Excluir turma</button></div>').join('');out.querySelectorAll('.delete-class').forEach(btn=>btn.onclick=()=>{let i=Number(btn.dataset.index),c=classes[i];if(!confirm('Excluir a turma '+c.name+'? As avaliações vinculadas e os registros de correção dessas avaliações também serão excluídos. Esta ação não pode ser desfeita.'))return;let removedIds=exams.filter(e=>e.classIndex===i).map(e=>e.id);exams=exams.filter(e=>e.classIndex!==i);exams.forEach(e=>{if(e.classIndex>i)e.classIndex--});classes.splice(i,1);let sessions=JSON.parse(localStorage.getItem('gf4_sessions')||'[]');localStorage.setItem('gf4_sessions',JSON.stringify(sessions.filter(x=>!removedIds.includes(x.examId))));if(active&&removedIds.includes(active.id))active=null;persist();alert('Turma e dados vinculados excluídos.')})}
+function fillSelects(){let opts='<option value="">Selecione</option>'+classes.map((c,i)=>'<option value="'+i+'">'+esc(c.school+' — '+c.name)+'</option>').join('');$('classSelect').innerHTML=opts}
+function renderExams(){let html=exams.map((e,i)=>'<div class="row"><b>'+esc(e.title)+'</b> — '+esc(classes[e.classIndex]?.name||'Turma')+' — '+e.count+' questões — '+(e.answers?'gabarito salvo • código '+(e.code||'pendente'):'gabarito pendente')+'<br><button class="action secondary delete-exam" data-index="'+i+'">Excluir avaliação</button></div>').join('');$('examList').innerHTML=html;$('examList').querySelectorAll('.delete-exam').forEach(b=>b.onclick=()=>{let i=Number(b.dataset.index),e=exams[i];if(!confirm('Excluir a avaliação '+e.title+' e seu gabarito oficial? Os registros de correção vinculados também serão excluídos.'))return;let id=e.id;exams.splice(i,1);let sessions=JSON.parse(localStorage.getItem('gf4_sessions')||'[]');localStorage.setItem('gf4_sessions',JSON.stringify(sessions.filter(x=>x.examId!==id)));if(active&&active.id===id)active=null;persist();$('answerEditor').innerHTML='';$('cardPreview').innerHTML='';$('printCard').classList.add('hidden');alert('Avaliação e dados vinculados excluídos.')});let o='<option value="">Selecione</option>'+exams.map((e,i)=>'<option value="'+i+'">'+esc(e.title+' — '+(classes[e.classIndex]?.name||''))+'</option>').join('');$('answerExamSelect').innerHTML=o;$('cardExamSelect').innerHTML=o}
+$('saveClass').onclick=()=>{let school=$('school').value.trim(),teacher=$('teacher').value.trim(),name=$('className').value.trim(),students=$('students').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(!school||!name||!students.length)return alert('Informe escola, turma e alunos.');classes.push({school,teacher,name,students});$('students').value='';$('teacher').value='';persist();alert('Turma cadastrada!')};
+$('csvBtn').onclick=()=>$('csv').click();$('csv').onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=> $('students').value=r.result.split(/\r?\n/).map(x=>x.split(/[;,]/)[0]).filter(Boolean).join('\n');r.readAsText(f)};
+$('createExam').onclick=()=>{let ci=$('classSelect').value;if(ci==='')return alert('Selecione uma turma.');let e={id:'GF-'+Date.now(),code:null,title:$('examTitle').value.trim()||'Avaliação',classIndex:Number(ci),count:Number($('questionCount').value),alts:Number($('altCount').value),total:Number($('examTotal').value)||10,answers:null};exams.push(e);active=e;persist();alert('Avaliação criada. Agora vá à aba Preencher gabarito para cadastrar as respostas corretas.');$('answerExamSelect').value=exams.length-1;$('cardExamSelect').value=exams.length-1;buildAnswerEditor()};
+function buildAnswerEditor(){let idx=$('answerExamSelect').value;if(idx===''){ $('answerEditor').innerHTML='';return}let e=exams[Number(idx)],letters='ABCDE'.slice(0,e.alts);$('answerEditor').innerHTML='<p class="notice">'+esc(e.title)+' — '+e.count+' questões. Marque a alternativa correta de cada questão.</p><div class="qgrid">'+Array.from({length:e.count},(_,i)=>'<div class="q"><b>Questão '+(i+1)+'</b><div class="choices">'+letters.split('').map(l=>'<label><input type="radio" name="q'+i+'" value="'+l+'" '+(e.answers&&e.answers[i]===l?'checked':'')+'>'+l+'</label>').join('')+'</div></div>').join('')+'</div><button class="action secondary" id="deleteAnswerKey">Excluir gabarito oficial</button>';let del=$('deleteAnswerKey');del.onclick=()=>{if(!confirm('Apagar somente o gabarito oficial desta avaliação?'))return;e.answers=null;persist();buildAnswerEditor();$('answerStatus').innerHTML='<p class="notice">Gabarito oficial apagado. A avaliação foi mantida.</p>'}}
+$('answerExamSelect').onchange=buildAnswerEditor;
+$('saveAnswers').onclick=()=>{let idx=$('answerExamSelect').value;if(idx==='')return alert('Selecione uma avaliação.');let e=exams[Number(idx)],ans=[];for(let i=0;i<e.count;i++){let r=document.querySelector('input[name="q'+i+'"]:checked');if(!r)return alert('Preencha a resposta correta da questão '+(i+1));ans.push(r.value)}e.answers=ans;if(!e.code)e.code=nextExamCode();persist();$('answerStatus').innerHTML='<p class="notice">Gabarito oficial salvo com sucesso! Agora você pode gerar o cartão-resposta.</p>'};
+$('generateCard').onclick=()=>{let idx=$('cardExamSelect').value;if(idx==='')return alert('Selecione uma avaliação.');let e=exams[Number(idx)],c=classes[e.classIndex];if(!e.answers||!e.code)return alert('Salve primeiro o gabarito oficial. O código será criado automaticamente nesse momento.');active=e;let maxPerSheet=e.count<=20?4:(e.count<=35?2:1);$('cardCopies').value=maxPerSheet;let letters='ABCDE'.slice(0,e.alts);$('cardPreview').innerHTML='<div class="card omr-card"><span class="fiducial tl"></span><span class="fiducial tr"></span><span class="fiducial bl"></span><span class="fiducial br"></span><h2 style="text-align:center">'+esc(e.title)+'</h2><p>'+esc(c.school)+' — '+esc(c.name)+'</p><p>Professor(a): '+esc(c.teacher||'________________________________')+'</p><p><b>Código da prova: '+esc(e.code)+'</b></p><p>Aluno: __________________________________________</p><p>Data: ____/____/________</p><div class="answer-list">'+Array.from({length:e.count},(_,i)=>'<div class="answer-row"><b>'+String(i+1).padStart(2,'0')+'</b><div style="display:flex;gap:10px;align-items:center">'+letters.split('').map(l=>'<span class="bubble">'+l+'</span>').join('')+'</div></div>').join('')+'</div><p style="font-size:10px;text-align:center">Preencha completamente apenas uma alternativa por questão. Não marque fora dos círculos.</p></div>';$('printCard').classList.remove('hidden')};
+$('printCard').onclick=()=>{let card=$('cardPreview').firstElementChild;if(!card)return alert('Gere o cartão-resposta primeiro.');let idx=$('cardExamSelect').value,e=exams[Number(idx)];if(!e)return alert('Selecione uma avaliação.');let copies=Math.max(1,Math.min(300,Number($('cardCopies').value)||1));let perPage=e.count<=20?4:(e.count<=35?2:1);let pageCount=Math.ceil(copies/perPage);$('printContent').innerHTML='<div class="print-pages"></div>';let pages=$('printContent').firstElementChild;for(let pg=0;pg<pageCount;pg++){let page=document.createElement('div');page.className='print-page';let count=Math.min(perPage,copies-pg*perPage);let cols=perPage===4?2:(perPage===2?2:1);let rows=perPage===4?2:(perPage===2?1:1);page.style.gridTemplateColumns='repeat('+cols+',minmax(0,1fr))';page.style.gridTemplateRows='repeat('+rows+',minmax(0,1fr))';for(let j=0;j<count;j++){let copy=card.cloneNode(true);copy.classList.add('print-card');copy.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));page.appendChild(copy)}pages.appendChild(page)}window.print()}
+function renderExamPicker(){let saved=exams.map((e,i)=>({e,i})).filter(x=>Array.isArray(x.e.answers)&&x.e.code);$('examPicker').innerHTML='<option value="">Selecione a prova</option>'+saved.map(x=>'<option value="'+x.i+'">'+esc(x.e.code+' — '+x.e.title+' — '+(classes[x.e.classIndex]?.name||''))+'</option>').join('')}
+$('examPicker').onchange=()=>{let idx=$('examPicker').value;active=idx===''?null:exams[Number(idx)];$('loadedExam').classList.add('hidden');$('studentSelect').innerHTML='<option value="">Selecione o aluno</option>';if(!active)return;let c=classes[active.classIndex];if(!c){active=null;return alert('A turma desta avaliação não foi encontrada.')}$('loadedExam').textContent='Prova '+active.code+' | '+active.title+' | Turma: '+c.name;$('loadedExam').classList.remove('hidden');$('studentSelect').innerHTML='<option value="">Selecione o aluno</option>'+c.students.map(st=>'<option>'+esc(st)+'</option>').join('')};
+let cameraStream=null,omrTimer=null,lastReadSignature='';
+function cvIsReady(){return !!(window.cv&&window.cv.Mat&&window.cv.findContours)}
+function setOmr(msg,cls=''){ $('omrResult').className='notice '+cls; $('omrResult').textContent=msg }
+
+function setOmr(msg,cls=''){ $('omrResult').className='notice '+cls; $('omrResult').textContent=msg }
+
+/* Os quatro marcadores são ordenados geometricamente; em seguida testamos
+   as oito orientações possíveis para também aceitar cartões girados. */
+function findMarkers(src){
+  let gray=new cv.Mat(),bin=new cv.Mat(),contours=new cv.MatVector(),hier=new cv.Mat();
+  let candidates=[];
+  try{
+    cv.cvtColor(src,gray,cv.COLOR_RGBA2GRAY);
+    cv.threshold(gray,bin,60,255,cv.THRESH_BINARY_INV);
+    cv.findContours(bin,contours,hier,cv.RETR_EXTERNAL,cv.CHAIN_APPROX_SIMPLE);
+    for(let i=0;i<contours.size();i++){
+      let c=contours.get(i),area=cv.contourArea(c),r=cv.boundingRect(c);
+      let ratio=Math.abs(r.width-r.height)/Math.max(r.width,r.height);
+      let fill=area/(r.width*r.height);
+      if(area>100 && r.width>8 && r.height>8 && ratio<.30 && fill>.62){
+        candidates.push({x:r.x+r.width/2,y:r.y+r.height/2,area,side:(r.width+r.height)/2});
+      }
+      c.delete();
+    }
+  }finally{gray.delete();bin.delete();contours.delete();hier.delete()}
+  if(candidates.length<4)return null;
+  // Descarta pequenos falsos positivos e escolhe os quatro marcadores mais consistentes.
+  candidates.sort((a,b)=>b.area-a.area);
+  let pool=candidates.slice(0,Math.min(12,candidates.length));
+  let best=null,bestScore=-Infinity;
+  for(let a=0;a<pool.length;a++)for(let b=a+1;b<pool.length;b++)
+    for(let c=b+1;c<pool.length;c++)for(let d=c+1;d<pool.length;d++){
+      let group=[pool[a],pool[b],pool[c],pool[d]];
+      let sides=group.map(p=>p.side).sort((x,y)=>x-y),med=(sides[1]+sides[2])/2;
+      let sizePenalty=group.reduce((s,p)=>s+Math.abs(p.side-med)/med,0);
+      let cx=group.reduce((s,p)=>s+p.x,0)/4,cy=group.reduce((s,p)=>s+p.y,0)/4;
+      let ordered=group.slice().sort((p,q)=>Math.atan2(p.y-cy,p.x-cx)-Math.atan2(q.y-cy,q.x-cx));
+      let area=Math.abs(ordered.reduce((s,p,i)=>{let n=ordered[(i+1)%4];return s+p.x*n.y-n.x*p.y},0))/2;
+      let score=area/(1+sizePenalty*2);
+      if(score>bestScore){bestScore=score;best=ordered}
+    }
+  if(!best)return null;
+  let w=src.cols,h=src.rows;
+  let minX=Math.min(...best.map(p=>p.x)),maxX=Math.max(...best.map(p=>p.x));
+  let minY=Math.min(...best.map(p=>p.y)),maxY=Math.max(...best.map(p=>p.y));
+  if(maxX-minX<w*.22 || maxY-minY<h*.22)return null;
+  return best;
+}
+function warpForOrder(src,pts,width,height){
+  let dst=cv.matFromArray(4,1,cv.CV_32FC2,[0,0,width-1,0,width-1,height-1,0,height-1]);
+  let srcPts=cv.matFromArray(4,1,cv.CV_32FC2,pts.flatMap(p=>[p.x,p.y]));
+  let M=cv.getPerspectiveTransform(srcPts,dst),warped=new cv.Mat();
+  cv.warpPerspective(src,warped,M,new cv.Size(width,height));
+  dst.delete();srcPts.delete();M.delete();
+  return warped;
+}
+function chooseCardOrientation(src,pts){
+  let best=null,bestScore=-1;
+  for(let reverse of [false,true]){
+    let base=reverse?pts.slice().reverse():pts.slice();
+    for(let k=0;k<4;k++){
+      let order=base.slice(k).concat(base.slice(0,k));
+      let small=warpForOrder(src,order,400,580),gray=new cv.Mat();
+      try{
+        cv.cvtColor(small,gray,cv.COLOR_RGBA2GRAY);
+        // O cabeçalho do cartão contém título e identificação; ajuda a distinguir
+        // o topo correto do rodapé quando a folha chega girada.
+        let y0=Math.round(.035*gray.rows),y1=Math.round(.205*gray.rows);
+        let roi=gray.roi(new cv.Rect(12,y0,gray.cols-24,y1-y0));
+        let data=roi.data,score=0;
+        for(let i=0;i<data.length;i++)if(data[i]<145)score++;
+        score/=data.length;
+        if(score>bestScore){bestScore=score;best=order}
+        roi.delete();
+      }finally{gray.delete();small.delete()}
+    }
+  }
+  if(bestScore<.008)return null;
+  return best;
+}
+function sampleOmr(src){
+  let pts=findMarkers(src);
+  if(!pts)return {error:'Não localizei os quatro quadrados pretos. Enquadre o cartão inteiro, sem cortar os cantos.'};
+  let order=chooseCardOrientation(src,pts);
+  if(!order)return {error:'Encontrei os marcadores, mas não consegui identificar o topo do cartão. Melhore a iluminação e mantenha a folha inteira visível.'};
+  let warped=warpForOrder(src,order,800,1160),gray=new cv.Mat();
+  try{
+    cv.cvtColor(warped,gray,cv.COLOR_RGBA2GRAY);
+    let e=active,letters='ABCDE'.slice(0,e.alts),n=e.count,results=[];
+    let xStart=.2425,xStep=.155,yStart=.248,yEnd=.642;
+    let radius=10,threshold=.60;
+    for(let q=0;q<n;q++){
+      let y=Math.round((n===1?(yStart+yEnd)/2:yStart+(yEnd-yStart)*q/(n-1))*gray.rows);
+      let scores=[];
+      for(let a=0;a<e.alts;a++){
+        let x=Math.round((xStart+xStep*a)*gray.cols),dark=0,total=0;
+        for(let yy=-radius;yy<=radius;yy++)for(let xx=-radius;xx<=radius;xx++)
+          if(xx*xx+yy*yy<=radius*radius){
+            total++;
+            if(x+xx>=0&&y+yy>=0&&x+xx<gray.cols&&y+yy<gray.rows&&gray.ucharPtr(y+yy,x+xx)[0]<145)dark++;
+          }
+        scores.push(dark/total);
+      }
+      let marked=scores.map((v,i)=>({v,i})).filter(x=>x.v>=threshold);
+      let answer=marked.length>1?'DUPLA':marked.length===1?letters[marked[0].i]:'BRANCO';
+      results.push({q:q+1,answer,scores});
+    }
+    return {results};
+  }finally{gray.delete();warped.delete()}
+}
+
+function showOmrRead(data){let e=active;if(data.error){setOmr(data.error,'omr-warn');return}let letters='ABCDE'.slice(0,e.alts),html='<h3>Leitura detectada — confira antes de registrar</h3><p class="notice">As respostas são uma pré-leitura. Iluminação, impressão e posição podem afetar o resultado.</p><table><tr><th>Questão</th><th>Leitura</th><th>Gabarito</th><th>Status</th></tr>';let ok=0,blank=0,multi=0,wrong=0;data.results.forEach(r=>{let key=e.answers[r.q-1],status=r.answer==='BRANCO'?'Em branco':r.answer==='DUPLA'?'Dupla':r.answer===key?'Correta':'Incorreta';if(status==='Correta')ok++;else if(status==='Em branco')blank++;else if(status==='Dupla')multi++;else wrong++;html+='<tr><td>'+r.q+'</td><td><select data-q="'+r.q+'">'+['BRANCO','DUPLA',...letters.split('')].map(v=>'<option '+(r.answer===v?'selected':'')+' value="'+v+'">'+(v==='BRANCO'?'Em branco':v==='DUPLA'?'Dupla':v)+'</option>').join('')+'</select></td><td>'+key+'</td><td>'+status+'</td></tr>'});html+='</table><p><b>'+ok+'</b> corretas · <b>'+wrong+'</b> incorretas · <b>'+blank+'</b> em branco · <b>'+multi+'</b> duplas</p><button class="action" id="confirmOmr">Confirmar leitura</button>'; $('omrAnswers').innerHTML=html;$('omrAnswers').classList.remove('hidden');$('omrAnswers').querySelectorAll('select').forEach(sel=>sel.onchange=()=>{let row=data.results[Number(sel.dataset.q)-1];row.answer=sel.value;showOmrRead(data)});$('confirmOmr').onclick=()=>{if(!$('studentSelect').value)return alert('Selecione o aluno antes de confirmar.');let final=data.results.map(r=>r.answer),sessions=JSON.parse(localStorage.getItem('gf4_sessions')||'[]');sessions.push({id:'S-'+Date.now(),examId:e.id,examCode:e.code,student:$('studentSelect').value,answers:final,correct:final.filter((a,i)=>a===e.answers[i]).length,createdAt:new Date().toISOString()});localStorage.setItem('gf4_sessions',JSON.stringify(sessions));setOmr('Leitura registrada para '+$('studentSelect').value+'. '+sessions[sessions.length-1].correct+' acertos.','omr-good');$('omrAnswers').classList.add('hidden')};}
+function scanFrame(){if(!cameraStream||!active||!cvIsReady())return;try{let v=$('cameraVideo'),canvas=$('omrCanvas');if(v.readyState<2||v.videoWidth===0)return;canvas.width=Math.min(900,v.videoWidth);canvas.height=Math.round(canvas.width*v.videoHeight/v.videoWidth);let ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(v,0,0,canvas.width,canvas.height);let src=cv.imread(canvas);let out=sampleOmr(src);src.delete();if(out.error){setOmr(out.error,'omr-warn')}else{let sig=out.results.map(x=>x.answer).join('|');if(sig!==lastReadSignature){lastReadSignature=sig;setOmr('Cartão alinhado. Leitura preliminar encontrada; confira a tabela abaixo.','omr-good');showOmrRead(out)}}}catch(err){setOmr('Falha no processamento do quadro: '+(err.message||err),'omr-bad');if(omrTimer){clearInterval(omrTimer);omrTimer=null}}}
+$('startCamera').onclick=async()=>{if(!active)return alert('Selecione primeiro a prova.');if(!$('studentSelect').value)return alert('Selecione o aluno antes de iniciar a leitura.');if(!navigator.mediaDevices?.getUserMedia)return alert('A câmera exige que o aplicativo seja aberto pelo endereço HTTPS do GitHub Pages, não pelo arquivo baixado.');try{cameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}},audio:false});$('cameraVideo').srcObject=cameraStream;$('cameraVideo').style.display='block';await $('cameraVideo').play();if(!cvIsReady()){setOmr('Câmera aberta. Carregando o mecanismo de visão computacional; aguarde alguns segundos.','omr-warn');let tries=0;let wait=setInterval(()=>{tries++;if(cvIsReady()||tries>40){clearInterval(wait);if(cvIsReady()){setOmr('Mecanismo carregado. Posicione os quatro quadrados pretos dentro do enquadramento.');omrTimer=setInterval(scanFrame,700)}else setOmr('Não foi possível carregar o mecanismo de leitura. Verifique a conexão com a internet e recarregue a página.','omr-bad') }},500)}else{setOmr('Posicione o cartão inteiro e mantenha os quatro quadrados visíveis.');omrTimer=setInterval(scanFrame,700)}}catch(err){setOmr('Não foi possível abrir a câmera: '+err.name+'. Abra o site HTTPS e confira a permissão de câmera do Chrome.','omr-bad')}};
+$('stopCamera').onclick=()=>{if(omrTimer)clearInterval(omrTimer);omrTimer=null;if(cameraStream)cameraStream.getTracks().forEach(t=>t.stop());cameraStream=null;$('cameraVideo').srcObject=null;$('cameraVideo').style.display='none';setOmr('Câmera fechada.')};
+
+persist();
+</script></body></html>
